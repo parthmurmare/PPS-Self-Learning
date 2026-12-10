@@ -36,8 +36,8 @@ Assignment 5| AI-Assisted Code Documentation
 🛠️ Tools and Technologies Used
 
 - Programming Language: C
-- AI Assistant: ChatGPT
-- Compiler: Online C Compiler
+- AI Assistant: Claude 
+- Compiler: Online GDB 
 - Version Control: GitHub
 - Development Device: Smartphone
 
