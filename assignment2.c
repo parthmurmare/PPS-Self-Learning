@@ -22,7 +22,7 @@ int main()
     scanf("%d", &rollNo);
 
     printf("Enter Name: ");
-    scanf("%49s", name);
+    scanf(" %49[^\n]", name);
 
     // Write details into the file
     fprintf(file, "Roll Number: %d\nName: %s\n",
