@@ -12,6 +12,7 @@ Welcome to my PPS Self-Learning Activity Repository. This repository contains my
 - Division: F
 - College: D. Y. Patil College of Engineering and Technology, Kolhapur
 - Academic Year: 2026–2027
+- GitHub : https://github.com/parthmurmare/PPS-Self-Learning/tree/main
 
 🎯 Objectives
 
